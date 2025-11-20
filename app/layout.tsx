@@ -13,6 +13,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   //change 1
+  //change 2
   return (
     <html lang="en">
       <body className={`${inter.className} antialiased`}>{children}</body>
